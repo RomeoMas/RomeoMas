@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Yo hi, I'm RomeoMas 👋</h1>
 
-<!--
-**RomeoMas/RomeoMas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Full-Stack • Backend • Discord Developer • Automation
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+22 y/o developer specializing in web applications, Discord bots, OAuth integrations, and automation.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I'm a Full-Stack and Backend Developer focused on building scalable web applications, Discord bots, backend services, and automation tools.
+I work with Discord OAuth, roleplay/moderation systems, dashboards, APIs, desktop applications, and custom solutions.
+I'm the sole developer of **Forbidden Network**, a platform designed and maintained entirely by me.
+
+---
+
+## Skills
+
+**TypeScript:** Node.js, Discord.js, Electron
+
+**JavaScript:** Express.js
+
+**Python:** discord.py
+
+**Frontend:** HTML, CSS, Bootstrap, Tailwind CSS
+
+**Database:** MongoDB, Neon
+
+**Tools:** Git
+
+---
+
+## Main Project
+
+🌐 https://forbidden-network.vercel.app
+
+---
+
+## Focus
+
+- Discord Bots
+- OAuth2 & Discord Integrations
+- Backend Development
+- Full-Stack Web Applications
+- Desktop Applications (Electron)
+- Automation Tools
