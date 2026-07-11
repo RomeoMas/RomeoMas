@@ -1,7 +1,5 @@
-<h1 align="center">Yo hi, I'm RomeoMas 👋</h1>
-
 <p align="center">
-Full-Stack • Backend • Discord Developer • Automation
+Full-Stack • Backend • Discord Developer
 </p>
 
 <p align="center">
@@ -13,7 +11,7 @@ Full-Stack • Backend • Discord Developer • Automation
 ## About Me
 
 I'm a Full-Stack and Backend Developer focused on building scalable web applications, Discord bots, backend services, and automation tools.
-I work with Discord OAuth, roleplay/moderation systems, dashboards, APIs, desktop applications, and custom solutions.
+I work with Discord OAuth, roleplay systems, dashboards, APIs, desktop applications, and custom solutions.
 I'm the sole developer of **Forbidden Network**, a platform designed and maintained entirely by me.
 
 ---
