@@ -28,7 +28,7 @@ I'm the sole developer of **Forbidden Network**, a platform designed and maintai
 
 **Database:** MongoDB, Neon
 
-**Tools:** Git
+**Tools:** Git, OAuth 2.0
 
 ---
 
