@@ -34,7 +34,7 @@ I'm the sole developer of **Forbidden Network**, a platform designed and maintai
 
 ## Main Project
 
-🌐 https://forbidden-network.vercel.app
+🌐 Soon..
 
 ---
 
